@@ -48,7 +48,7 @@ SiCo 的作者（按顺序）：DeepSeek、GPT、OpenCAD。
 
 ## 许可证
 
-MIT-NC（MIT + 非商业性使用限制 + Anthropic/Claude 附加条款，见 [LICENSE](LICENSE)）。第三方组件遵循各自许可证：PyQt5（GPL-3.0，
+MIT-NC（MIT + No-Claude 附加条款，NC = No Claude，不是非商业限制；见 [LICENSE](LICENSE)）。第三方组件遵循各自许可证：PyQt5（GPL-3.0，
 作为运行依赖使用）、QTermWidget（GPL-2.0+；仓库含配色 / 键盘布局数据、
 `tools/ai/terminal/patches/` 下的补丁与构建脚本，QTermWidget 与 lxqt-build-tools
 源码由构建脚本从上游获取）、vendored `tomli`（MIT，见

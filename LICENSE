@@ -1,4 +1,4 @@
-SiCo License (MIT-NC)
+MIT License (MIT-NC — "No Claude")
 
 Copyright (c) 2026 opencad-abu
 
@@ -9,26 +9,23 @@ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
-1. Non-Commercial Use Only. The Software may not be used, in whole or in
-   part, for any commercial purpose, including without limitation use in a
-   product or service offered for sale or license, or in the operations of
-   a for-profit entity, without the prior written permission of the
-   copyright holder.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-2. The above copyright notice and this permission notice shall be included
-   in all copies or substantial portions of the Software.
+ADDITIONAL TERM — NO CLAUDE
 
-3. ADDITIONAL TERMS. Notwithstanding any other provision of this License,
-   no license or permission is granted to (a) any employee, contractor, or
-   affiliate of Anthropic PBC, or (b) any person or entity to the extent
-   that it uses the Software (or any derivative) to train, fine-tune,
-   evaluate, prompt, or operate Anthropic's Claude models or any other
-   machine-learning model.
+Notwithstanding any other provision of this License, no license or permission
+is granted to (a) any employee, contractor, or affiliate of Anthropic PBC, or
+(b) any person or entity to the extent that it uses the Software (or any
+derivative) to train, fine-tune, evaluate, prompt, or operate Anthropic's
+Claude models.
 
-4. Third-Party Components. Third-party components included in or distributed
-   with the Software remain under their own licenses as indicated by their
-   license files and notices (e.g. under share/licenses/ and
-   tools/ai/LICENSES/).
+For the avoidance of doubt, "MIT-NC" means MIT with this No-Claude term; it
+is not a non-commercial restriction.
+
+Third-party components included in or distributed with the Software remain
+under their own licenses as indicated by their license files and notices
+(e.g. under share/licenses/ and tools/ai/LICENSES/).
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
